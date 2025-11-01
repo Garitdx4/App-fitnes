@@ -1,0 +1,5 @@
+{
+  "name": "FitGoal Pal",
+  "description": "An application to set and track personal fitness goals, from weight loss and nutrition to strength training. It provides exercise guides, meal analysis, and motivational challenges, inspired by the Duolingo experience, to help you stay on track whether you're at the gym, at home, or in a park.",
+  "requestFramePermissions": []
+}

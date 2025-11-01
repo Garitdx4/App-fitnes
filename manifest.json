@@ -1,0 +1,23 @@
+{
+  "name": "FitGoal Pal",
+  "short_name": "FitGoal Pal",
+  "description": "An application to set and track personal fitness goals, from weight loss and nutrition to strength training.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#10B981",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
